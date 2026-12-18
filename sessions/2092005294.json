@@ -1,0 +1,7 @@
+{
+  "userId": "2092005294",
+  "savedAt": "2026-12-18T08:55:54.057Z",
+  "files": {
+    "creds.json": "{\"noiseKey\":{\"private\":{\"type\":\"Buffer\",\"data\":\"yE9WyJeEET/Wv5MjeTuQeaCMqdWoEIDAofydOR5+60U=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"9BcQtjH7p5PLUcdKorWv6QYONXJUZxU4eTOgFMdcs0g=\"}},\"pairingEphemeralKeyPair\":{\"private\":{\"type\":\"Buffer\",\"data\":\"6Anj9MtrVcAxNRy9vSokHEi/y8ymtpOth9id6de1K2A=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"XxwoDX9Wa2UdVm4rsmXRXRu5qE9vwhwDQkzHbtsX3jo=\"}},\"signedIdentityKey\":{\"private\":{\"type\":\"Buffer\",\"data\":\"SDt+COISERhsjyJwBQMUBGwfIXV3J5LNYRqhnnr4W2E=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"p7li4EETMJYf+9KfvNZbQQZqB8cxg/G7dqCPYBgfAw0=\"}},\"signedPreKey\":{\"keyPair\":{\"private\":{\"type\":\"Buffer\",\"data\":\"qMZWkvvk7Ee6rbmbOxqfBkY3ijnHyVdzMs1gVK1YCUo=\"},\"public\":{\"type\":\"Buffer\",\"data\":\"CSTS95SX0wm71pCq8W5zFhmR2k0zeHkOYUKQJZ1aCVg=\"}},\"signature\":{\"type\":\"Buffer\",\"data\":\"acjftk6amTZjw8IaWTM3/Fg7hS974SFRVy/wsWLvb+LZK69zeC7As3Wd+kP1pV/3JegsgJ1RVMsS+SbbJzuThg==\"},\"keyId\":1},\"registrationId\":174,\"advSecretKey\":\"AKtdukHpsuOB1UzlXyoRBatvCccLJiTida7L/CRtKRY=\",\"processedHistoryMessages\":[],\"nextPreKeyId\":1,\"firstUnuploadedPreKeyId\":1,\"accountSyncCounter\":0,\"accountSettings\":{\"unarchiveChats\":false},\"registered\":false,\"pairingCode\":\"PANNOFFC\",\"me\":{\"id\":\"6283125895755@s.whatsapp.net\",\"name\":\"~\"}}"
+  }
+}
